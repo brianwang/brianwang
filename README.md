@@ -64,7 +64,20 @@ pip install -e . pytest && pytest -q      # 7 passed
 
 ## 在线产品
 
-**[LumaID Studio](https://www.pictool.pro)** — 面向海外的证件照 SaaS。一张照片自动生成合规的签证 / 护照 / 驾照照片：抠图换底、尺寸裁剪、4x6 打印排版。中 / 英 / 日 / 韩 / 西五语言、订阅支付、PWA、公开 API（[文档](https://www.pictool.pro/docs)）。Next.js + Postgres + 阿里云视觉。
+[![LumaID Studio](assets/lumalid-studio.png)](https://www.pictool.pro)
+
+### [LumaID Studio](https://www.pictool.pro) — 海外证件照 SaaS
+
+一张正面照，自动完成抠图换底、尺寸裁剪、五官居中，输出签证 / 护照 / 驾照 / ID 照片，并可生成 4x6 打印排版。
+
+- **在线地址**：[www.pictool.pro](https://www.pictool.pro)
+- **多语言**：中文 / English / 日本語 / 한국어 / Español
+- **能力**：白 / 浅灰 / 蓝底，签证 / 护照 / 驾照 / 2x2 / 4x6 模板，公开 API，PWA 可安装
+- **变现**：订阅 + 一次性购买；生成扣次，下载不扣次
+- **定价**：$1.99 / 5 次（一次性）· $5.99 / 10 次/月 · $39.99 / 50 次/月 · $199.99 / 400 次/月
+- **技术**：Next.js + Postgres + Clerk + 阿里云视觉 + Vercel
+
+[产品文档](https://www.pictool.pro/docs) · [订阅套餐](https://www.pictool.pro/pricing)
 
 ---
 
