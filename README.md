@@ -76,6 +76,7 @@ pip install -e . pytest && pytest -q      # 7 passed
 - **变现**：订阅 + 一次性购买；生成扣次，下载不扣次
 - **定价**：$1.99 / 5 次（一次性）· $5.99 / 10 次/月 · $39.99 / 50 次/月 · $199.99 / 400 次/月
 - **技术**：Next.js + Postgres + Clerk + 阿里云视觉 + Vercel
+- **线上运营**：Creem live 收款；Google Search Console 域名已验证；sitemap 已提交；Vercel 托管
 
 [产品文档](https://www.pictool.pro/docs) · [订阅套餐](https://www.pictool.pro/pricing)
 
