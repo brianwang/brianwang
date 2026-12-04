@@ -17,6 +17,8 @@
 
 **[velvet-ai-companion](https://github.com/brianwang/velvet-ai-companion)** — AI 陪伴产品案例（18+）：11 个角色、长期记忆、独立音色、Telegram Mini App、Stars 订阅、双语 UX、审核与客服 bot。生产在跑，源码私有，案例公开。
 
+**[tg-ai-persona-bot](https://github.com/brianwang/tg-ai-persona-bot)** ![CI](https://github.com/brianwang/tg-ai-persona-bot/actions/workflows/tests.yml/badge.svg) — 脱敏版 Telegram AI 人格 bot 参考实现：aiogram 3、异步 SQLAlchemy、Telegram Stars 幂等订阅、记忆窗口、Docker。**`pytest` 3 passed，CI 通过，clone 即可跑。**
+
 **[deal-radar](https://github.com/brianwang/deal-radar)** ![CI](https://github.com/brianwang/deal-radar/actions/workflows/ci.yml/badge.svg) — AI 接单助手：聚合多渠道需求、按匹配度打分、生成投标信。半自动，人工审核后发出。**有测试，可本地跑通。**
 
 **[China Web Agent Bench](https://github.com/brianwang/cn-web-agent-bench)** ![CI](https://github.com/brianwang/cn-web-agent-bench/actions/workflows/ci.yml/badge.svg) — 中文互联网平台的 agent 评测集。10 个真实任务，首轮成功率 37%，量化了登录墙、反自动化、动态渲染这些英文基准没有覆盖的障碍。
@@ -56,9 +58,13 @@ pip install -e . pytest && pytest -q      # 9 passed
 # 5) cron-guard —— 定时任务静默失败检测
 git clone https://github.com/brianwang/cron-guard && cd cron-guard
 pip install -e . pytest && pytest -q      # 7 passed
+
+# 6) tg-ai-persona-bot —— Telegram AI 人格 bot 参考实现
+git clone https://github.com/brianwang/tg-ai-persona-bot && cd tg-ai-persona-bot
+pip install -r requirements-dev.txt && pytest -q   # 3 passed
 ```
 
-五个仓库的 CI 都在 GitHub Actions 上真跑，不是摆设。
+六个仓库的 CI 都在 GitHub Actions 上真跑，不是摆设。
 
 ---
 
@@ -98,7 +104,7 @@ pip install -e . pytest && pytest -q      # 7 passed
 | 2014–2017 | 数据采集：Scrapy 爬虫、社交平台接口对接 | `amazone_comments_crawler`(2014) `suanming`(2016) `tumblr_mediaspider`(2017) |
 | 2019–2022 | 行业应用与算法：Webhook 对接、AGV 调度、教育平台 | `fb-webhook`(2019) `agvalgorithrim`(2021) `veduonline`(2022) `trueworld`(2022) |
 | 2025 | AI 应用起步：学习规划、长期项目实验 | `aiedu`(2025-07) `communistplan4mankind`(2025-10) |
-| 2026 | **AI 落地**：检索评测、自动化监控、agent 评测、产品化 | `rag-eval-kit` `cron-guard` `session-keeper` `cn-web-agent-bench` `deal-radar` `autocar` |
+| 2026 | **AI 落地**：检索评测、自动化监控、agent 评测、产品化 | `rag-eval-kit` `cron-guard` `session-keeper` `cn-web-agent-bench` `deal-radar` `autocar` `tg-ai-persona-bot` |
 
 技术栈换了五六轮，不变的是**只做能跑的东西**——上面每一行都能点进去看代码。
 
