@@ -32,6 +32,17 @@
 
 ---
 
+## 演示视频
+
+两条已经跑通的 AI 自动化 demo（带旁白，GitHub Pages 托管）：
+
+- [Lead Engine —— 脏 CSV → 去重、打分、每日优先名单](https://brianwang.github.io/ai-automation-demos/#lead-engine)
+- [Inbox Triage —— 收件箱分流、秒回、草稿](https://brianwang.github.io/ai-automation-demos/#inbox-triage)
+
+完整页面：https://brianwang.github.io/ai-automation-demos/
+
+---
+
 ## 自己验证
 
 不要求你相信描述，直接跑：
